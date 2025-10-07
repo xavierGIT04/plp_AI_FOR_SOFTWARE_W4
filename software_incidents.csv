@@ -1,0 +1,16 @@
+Incident_ID,Complexity_Score,Impact_Users,Frequency_Past_Week,Criticality_Index,Priority
+1,5,800,12,0.95,High
+2,2,10,1,0.15,Low
+3,4,500,8,0.8,High
+4,1,25,2,0.2,Low
+5,3,150,4,0.55,Medium
+6,5,950,15,0.99,High
+7,2,50,3,0.3,Low
+8,4,300,6,0.65,Medium
+9,1,5,0,0.1,Low
+10,3,400,7,0.7,Medium
+11,5,700,10,0.9,High
+12,2,100,3,0.4,Medium
+13,4,200,5,0.5,Medium
+14,1,15,1,0.18,Low
+15,3,600,9,0.85,High
